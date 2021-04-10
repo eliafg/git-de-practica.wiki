@@ -23,3 +23,16 @@ Fue aquí cuando me dí cuenta de que, tras haber editado otro archivo, no habí
 ![](https://media.discordapp.net/attachments/788259871765823509/830327618975957062/11.png)
 
 Tras esto, ejecuté el comando `pull` para enviar esta versión a mi repositorio en GitHub.
+
+## Branches
+
+En esta práctica también se vieron los branches, los cuales sirven para hacer sub-versiones de la rama principal (en este caso llamada **main**), y estos permiten hacer modificaciones a los archivos sin necesidad de afectar a la versión principal, pero a su vez sin necesidad de crear más archivos.
+Teniendo esto en cuenta, definí un branch nuevo llamado *feature*.
+
+![](https://media.discordapp.net/attachments/788259871765823509/830329043592806450/6.png)
+
+Teniendo este branch y seleccionando desde la consola para trabajar desde el mismo, edité uno de los archivos que venía en la rama principal y comparé ambas ramas usando `git diff`, obtuve los siguientes resultados...
+
+![](https://media.discordapp.net/attachments/788259871765823509/830330279629553674/10.png)
+
+Lo anterior me muestra que, a pesar de haber manipulado el mismo archivo, existe una diferencia entre la rama principal y la rama *feature*, y estas ramas después harán *merge* en la página web.
