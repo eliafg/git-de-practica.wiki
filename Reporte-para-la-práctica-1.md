@@ -36,3 +36,28 @@ Teniendo este branch y seleccionando desde la consola para trabajar desde el mis
 ![](https://media.discordapp.net/attachments/788259871765823509/830330279629553674/10.png)
 
 Lo anterior me muestra que, a pesar de haber manipulado el mismo archivo, existe una diferencia entre la rama principal y la rama *feature*, y estas ramas después harán *merge* en la página web.
+
+# Branch, pull request y merge.
+
+Una vez hecho `pull` de la rama *feature* en la consola, accedí a la página web para poder combinar estas ramas con sus respectivos cambios. Para lograr esto, nada más entrar al repositorio me salía la siguiente notificación.
+
+![](https://cdn.discordapp.com/attachments/788259871765823509/830331730812600340/Branches1.png)
+
+Tras dar click, revisé los cambios que había entre branches junto con un pull request.
+
+![](https://media.discordapp.net/attachments/788259871765823509/830331963377713192/Branches2.png?width=953&height=279)
+
+Estos eran los mismos cambios mostrados por el `git diff main` que había obtenido en la consola, así que acepté el pull request.
+
+![](https://media.discordapp.net/attachments/788259871765823509/830332157951737876/Branches3.png?width=953&height=475)
+
+GitHub revisó rápidamente si es que la rama creaba algún conflicto con la rama principal, pero no tuvo ningún problema, por lo que me ofreció hacerle `merge` a las ramas de mi repositorio.
+
+![](https://media.discordapp.net/attachments/788259871765823509/830332157951737876/Branches3.png?width=953&height=475)
+
+Acepté el merge, fusionando ambas ramas y con la posibilidad de borrar la rama *feature*, puesto que esta última ya no tenía utilidad, debido a que ya formaba parte de la rama principal. Aún con esto claro, decidí no borrarla y dejarla como material para futuras revisiones.
+
+![](https://cdn.discordapp.com/attachments/788259871765823509/830332801223753728/Branches4.png)
+
+## Conclusiones
+Está práctica fue verdaderamente buena, ha sido una grandiosa introducción al sistema Git y al entorno que ofrece GitHub. Estoy bastante contento con el procedimiento realizado y me han quedado bastante claro los conceptos clave de este sistema, y no puedo esperar a ser un usuario frecuente del mismo.
