@@ -1,0 +1,25 @@
+# Procedimiento de la práctica 1
+## Creación de un repositorio
+Para este práctica, se inició por crear un nuevo repositorio y agregándole un README.md, el cual es un archivo que permite introducir texto y este es mostrado cuando un usuario abre el proyecto.
+
+![](https://media.discordapp.net/attachments/788259871765823509/830324786638618674/1.png?width=953&height=494)
+
+## Consola de Git (GitBash)
+En mi caso, utilicé una emulación de GitBash para realizar los pasos establecidos en la práctica. Lo primero que hice fue descargar la versión de mi repositorio usando el comando `git clone`, lo que me permitió hacer una copia exacta del contenido de mi repositorio en GitHub.
+
+![](https://cdn.discordapp.com/attachments/788259871765823509/830325384117616670/2.png)
+
+## Manipulación de los archivos
+Para la mayor comodidad, antes de editar cualquier archivo me encargué de definir el editor de texto predeterminado, el cual en mi caso es *Notepad++*. Para facilitar el estar abriendo y cerrando el programa, corrí el comando `alias` junto con la ruta para llegar al programa. Después, establecí un nuevo archivo `hello-world.txt` y le puse un texto bastante breve. Y para revisar el estado actual del proyecto y confirmar que este archivo se encontraba en mi repositorio, usé el comando `git status`.
+
+![](https://media.discordapp.net/attachments/788259871765823509/830326484870627359/4.png)
+
+Como se puede apreciar, en la foto anterior me indicaba que no había algún **commit**, así que agregué uno para dar un poco de contexto en los cambios que estoy realizando.
+
+![](https://media.discordapp.net/attachments/788259871765823509/830327042125201438/5.png)
+
+Fue aquí cuando me dí cuenta de que, tras haber editado otro archivo, no había agregado estos archivos con el comando `git add`, así que agregué ambos y a su vez hice un `commit` nuevo con un mensaje para dar contexto a ambos.
+
+![](https://media.discordapp.net/attachments/788259871765823509/830327618975957062/11.png)
+
+Tras esto, ejecuté el comando `pull` para enviar esta versión a mi repositorio en GitHub.
